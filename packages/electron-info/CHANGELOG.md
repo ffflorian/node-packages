@@ -1,3 +1,7 @@
+## 1.34.3 (2026-11-30)
+
+This was a version bump only for electron-info to align it with other projects, there were no code changes.
+
 ## 1.34.2 (2026-11-26)
 
 ### 🏡 Chore

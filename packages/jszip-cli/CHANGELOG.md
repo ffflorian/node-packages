@@ -1,3 +1,9 @@
+## 3.18.3 (2026-11-30)
+
+### 🩹 Fixes
+
+- **deps:** bump glob from 14.0.6 to 14.0.7 ([#1566](https://github.com/ffflorian/node-packages/pull/1566))
+
 ## 3.18.2 (2026-11-26)
 
 ### 🏡 Chore

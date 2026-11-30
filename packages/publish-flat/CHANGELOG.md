@@ -1,3 +1,7 @@
+## 1.21.3 (2026-11-30)
+
+This was a version bump only for publish-flat to align it with other projects, there were no code changes.
+
 ## 1.21.2 (2026-11-26)
 
 ### 🩹 Fixes

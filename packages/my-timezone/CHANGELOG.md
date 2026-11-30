@@ -1,3 +1,9 @@
+## 1.17.3 (2026-11-30)
+
+### 🧱 Updated Dependencies
+
+- Updated ntpclient to 1.18.3
+
 ## 1.17.2 (2026-11-26)
 
 ### 🏡 Chore

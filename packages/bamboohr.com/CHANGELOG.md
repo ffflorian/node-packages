@@ -1,3 +1,7 @@
+## 1.8.4 (2026-11-30)
+
+This was a version bump only for bamboohr.com to align it with other projects, there were no code changes.
+
 ## 1.8.3 (2026-11-26)
 
 ### 🏡 Chore

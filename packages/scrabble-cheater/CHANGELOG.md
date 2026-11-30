@@ -1,3 +1,7 @@
+## 3.18.3 (2026-11-30)
+
+This was a version bump only for scrabble-cheater to align it with other projects, there were no code changes.
+
 ## 3.18.2 (2026-11-26)
 
 ### 🏡 Chore

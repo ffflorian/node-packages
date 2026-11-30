@@ -1,3 +1,9 @@
+## 1.19.4 (2026-11-30)
+
+### 🧱 Updated Dependencies
+
+- Updated crates.io to 2.6.4
+
 ## 1.19.3 (2026-11-26)
 
 ### 🧱 Updated Dependencies
