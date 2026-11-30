@@ -69,7 +69,7 @@ jobs:
             exit 0
           fi
           set -o pipefail
-          yarn nx release --yes --skip-publish 2>&1 | tee /tmp/release.log
+          yarn nx release --skip-publish 2>&1 | tee /tmp/release.log
           ./bin/stage-publish.sh 2>&1 | tee -a /tmp/release.log
 
       - name: Upload release log
@@ -118,7 +118,7 @@ jobs:
           git config --global "user.email" "${GIT_AUTHOR_EMAIL}"
           git config --global "user.name" "${GIT_AUTHOR_NAME}"
           set -o pipefail
-          yarn nx release "${{ inputs.specifier }}" --yes --skip-publish 2>&1 | tee /tmp/release.log
+          yarn nx release "${{ inputs.specifier }}" --skip-publish 2>&1 | tee /tmp/release.log
           ./bin/stage-publish.sh 2>&1 | tee -a /tmp/release.log
 
       - name: Upload release log
