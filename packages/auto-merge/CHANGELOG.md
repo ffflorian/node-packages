@@ -1,3 +1,7 @@
+## 1.10.4 (2026-12-01)
+
+This was a version bump only for @ffflorian/auto-merge to align it with other projects, there were no code changes.
+
 ## 1.10.3 (2026-11-30)
 
 This was a version bump only for @ffflorian/auto-merge to align it with other projects, there were no code changes.

@@ -1,3 +1,9 @@
+## 1.17.4 (2026-12-01)
+
+### 🧱 Updated Dependencies
+
+- Updated ntpclient to 1.18.4
+
 ## 1.17.3 (2026-11-30)
 
 ### 🧱 Updated Dependencies
