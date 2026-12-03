@@ -5838,7 +5838,7 @@ __metadata:
     logdown: "npm:3.3.1"
     nock: "npm:15.0.6"
     semver: "npm:7.8.6"
-    table: "npm:6.10.1"
+    table: "npm:6.10.2"
     tsx: "npm:4.23.15"
     typescript: "npm:7.0.2"
     vite: "npm:8.3.8"
@@ -11106,15 +11106,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"table@npm:6.10.1":
-  version: 6.10.1
-  resolution: "table@npm:6.10.1"
+"table@npm:6.10.2":
+  version: 6.10.2
+  resolution: "table@npm:6.10.2"
   dependencies:
     ajv: "npm:^8.0.1"
     slice-ansi: "npm:^4.0.0"
     string-width: "npm:^4.2.3"
     strip-ansi: "npm:^6.0.1"
-  checksum: 10c0/0aa3cd90766294e6f31676009e1fb2fa80249f803ac8f314ffd8c5c6db3fe888261fe7cefa21dc5c017eb2dbf3f9bc8cea1ee59e8cab855ea9af16ffed0f8d46
+  checksum: 10c0/f06a7cad4099357ab2a2c229a20815226927bb85c7cb4435c79ca38765abf6b4797bff1d252d1d56b85c988ebb259a40e44b4455c4fcc01bb40af0510483a318
   languageName: node
   linkType: hard
 
