@@ -11,6 +11,9 @@ updates:
         - crates.io
     directory: /
     groups:
+      ffflorian:
+        patterns:
+          - '@ffflorian/*'
       nx:
         patterns:
           - '@nx/*'
