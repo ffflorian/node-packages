@@ -1738,7 +1738,7 @@ __metadata:
     eslint: "npm:10.15.0"
     eslint-import-resolver-typescript: "npm:4.4.5"
     eslint-plugin-import: "npm:2.32.0"
-    eslint-plugin-oxlint: "npm:1.94.0"
+    eslint-plugin-oxlint: "npm:1.95.0"
     eslint-plugin-perfectionist: "npm:5.14.0"
     globals: "npm:17.14.0"
     jiti: "npm:2.7.0"
@@ -6307,14 +6307,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-oxlint@npm:1.94.0":
-  version: 1.94.0
-  resolution: "eslint-plugin-oxlint@npm:1.94.0"
+"eslint-plugin-oxlint@npm:1.95.0":
+  version: 1.95.0
+  resolution: "eslint-plugin-oxlint@npm:1.95.0"
   dependencies:
     jsonc-parser: "npm:^3.3.1"
   peerDependencies:
-    oxlint: ~1.94.0
-  checksum: 10c0/697624744dac61ba9b113296dbfd52080e334fe51ec129c314a5b0c150d5fb0efb7f14627149978753cb66a7d77eee68ccf5ae5fae3af31b2de3cc0348350e49
+    oxlint: ~1.95.0
+  checksum: 10c0/3435219a391b638b3e2ef6e371e2b3a0e4b136494555f717a4f5559bc6212b3a7407329392e2cbfc7ed13855f861751570f999d1d80d948d3f23f787907c3006
   languageName: node
   linkType: hard
 
