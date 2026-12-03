@@ -13,6 +13,8 @@ if [ -z "${tags}" ]; then
   exit 0
 fi
 
+failed=()
+
 for tag in ${tags}; do
   name="${tag%@*}"
   location="$(jq -r --arg name "${name}" 'select(.name == $name) | .location' <<< "${workspaces}")"
@@ -23,5 +25,14 @@ for tag in ${tags}; do
   fi
 
   echo "Staging ${tag} from ${location} ..."
-  (cd "${location}" && npm stage publish --access public)
+  if ! (cd "${location}" && npm stage publish --access public); then
+    # npm logs why the OIDC token exchange failed only at verbose level, then fails with ENEEDAUTH
+    grep -h "oidc" "$(ls -t "${HOME}"/.npm/_logs/*-debug-0.log | head -n 1)" || true
+    failed+=("${tag}")
+  fi
 done
+
+if [ "${#failed[@]}" -gt 0 ]; then
+  echo "Failed to stage: ${failed[*]}"
+  exit 1
+fi
