@@ -1,3 +1,11 @@
+## 1.4.3 (2026-12-03)
+
+### 🩹 Fixes
+
+- **deps:** bump eslint from 10.15.0 to 10.16.0  [ci skip] ([#1576](https://github.com/ffflorian/node-packages/pull/1576))
+- **deps:** bump typescript-eslint from 8.73.0 to 8.74.0  [ci skip] ([#1579](https://github.com/ffflorian/node-packages/pull/1579))
+- **deps:** bump eslint-plugin-oxlint from 1.94.0 to 1.95.0 ([#1584](https://github.com/ffflorian/node-packages/pull/1584))
+
 ## 1.4.2 (2026-11-26)
 
 ### 🩹 Fixes

@@ -1,3 +1,14 @@
+## 1.34.5 (2026-12-03)
+
+### 🩹 Fixes
+
+- **deps:** bump table from 6.10.1 to 6.10.2  [ci skip] ([#1583](https://github.com/ffflorian/node-packages/pull/1583))
+
+### 🏡 Chore
+
+- **deps-dev:** bump vitest from 5.1.1 to 5.1.2  [ci skip] ([#1577](https://github.com/ffflorian/node-packages/pull/1577))
+- **deps-dev:** bump vite from 8.3.8 to 8.4.0  [ci skip] ([#1578](https://github.com/ffflorian/node-packages/pull/1578))
+
 ## 1.34.4 (2026-12-01)
 
 This was a version bump only for electron-info to align it with other projects, there were no code changes.

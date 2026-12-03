@@ -1,3 +1,9 @@
+## 1.17.5 (2026-12-03)
+
+### 🩹 Fixes
+
+- **deps:** bump jimp from 1.6.1 to 2.2.1 ([#1575](https://github.com/ffflorian/node-packages/pull/1575))
+
 ## 1.17.4 (2026-12-01)
 
 This was a version bump only for @ffflorian/electron-icon-generator to align it with other projects, there were no code changes.

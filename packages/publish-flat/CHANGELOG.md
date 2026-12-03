@@ -1,3 +1,9 @@
+## 1.21.5 (2026-12-03)
+
+### 🩹 Fixes
+
+- **deps:** bump npm-packlist from 11.3.1 to 11.3.2  [ci skip] ([#1580](https://github.com/ffflorian/node-packages/pull/1580))
+
 ## 1.21.4 (2026-12-01)
 
 This was a version bump only for publish-flat to align it with other projects, there were no code changes.
