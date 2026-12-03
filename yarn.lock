@@ -7240,6 +7240,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"ignore-walk@npm:^9.0.1":
+  version: 9.0.1
+  resolution: "ignore-walk@npm:9.0.1"
+  dependencies:
+    minimatch: "npm:^11.0.2"
+  checksum: 10c0/7987a92a9a609f352d040eaaf812b3a67caa7076558c0ef171d91092825eb7a2db5df7a3dd40467c443335cbf602f0698850b4fccdafe974b6f34a7dd77076c6
+  languageName: node
+  linkType: hard
+
 "ignore@npm:7.0.12":
   version: 7.0.12
   resolution: "ignore@npm:7.0.12"
@@ -8996,14 +9005,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"npm-packlist@npm:11.3.1":
-  version: 11.3.1
-  resolution: "npm-packlist@npm:11.3.1"
+"npm-packlist@npm:11.3.2":
+  version: 11.3.2
+  resolution: "npm-packlist@npm:11.3.2"
   dependencies:
     glob: "npm:^14.0.3"
-    ignore-walk: "npm:^9.0.0"
+    ignore-walk: "npm:^9.0.1"
     proc-log: "npm:^7.0.0"
-  checksum: 10c0/39c13850a4b0ea4ecba154a6d16685f0aa71fa4705c6edcae000b5f8838516f0ac5998d6552b13cf2802563984aa3eaa6eddf1c301711daf8f979617c22a0d52
+  checksum: 10c0/e23cd7fec512087ca4e6b02178f68d26a8c1b0406decb0265bb719e990c0354e0509e04b7ef0869cc8bb57165103704dd44378d17a8fed502c7f0396d4222403
   languageName: node
   linkType: hard
 
@@ -10059,7 +10068,7 @@ __metadata:
     "@types/npmcli__arborist": "npm:6.3.3"
     commander: "npm:15.1.0"
     logdown: "npm:3.3.1"
-    npm-packlist: "npm:11.3.1"
+    npm-packlist: "npm:11.3.2"
     tsx: "npm:4.23.15"
     typescript: "npm:7.0.2"
   bin:
