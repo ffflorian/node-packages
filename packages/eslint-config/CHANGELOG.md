@@ -1,3 +1,11 @@
+## 1.4.4 (2026-12-10)
+
+### 🩹 Fixes
+
+- **deps:** bump eslint-plugin-oxlint from 1.95.0 to 1.96.0  [ci skip] ([#1589](https://github.com/ffflorian/node-packages/pull/1589))
+- **deps:** bump globals from 17.14.0 to 17.15.0  [ci skip] ([#1591](https://github.com/ffflorian/node-packages/pull/1591))
+- **deps:** bump eslint-import-resolver-typescript from 4.4.5 to 4.4.6  [ci skip] ([#1595](https://github.com/ffflorian/node-packages/pull/1595))
+
 ## 1.4.3 (2026-12-03)
 
 ### 🩹 Fixes

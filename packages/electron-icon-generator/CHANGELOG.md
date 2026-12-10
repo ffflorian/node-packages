@@ -1,3 +1,9 @@
+## 1.17.6 (2026-12-10)
+
+### 🩹 Fixes
+
+- **deps:** bump jimp from 2.2.1 to 2.3.0  [ci skip] ([#1590](https://github.com/ffflorian/node-packages/pull/1590))
+
 ## 1.17.5 (2026-12-03)
 
 ### 🩹 Fixes
