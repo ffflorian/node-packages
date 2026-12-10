@@ -9,7 +9,7 @@
   "devDependencies": {
     "@types/node": "~26",
     "http-status-codes": "2.3.0",
-    "nock": "15.0.6",
+    "nock": "15.0.7",
     "rimraf": "6.1.4",
     "tsx": "4.23.15",
     "typescript": "7.0.2",
