@@ -17,6 +17,10 @@ on:
           - minor
           - major
         default: patch
+      tag:
+        description: Stage an existing release tag instead of force releasing (e.g. @ffflorian/eslint-config@1.4.4)
+        type: string
+        default: ''
 
 jobs:
   build_test_publish:
@@ -86,7 +90,7 @@ jobs:
       issues: write
     name: Force release all packages
     runs-on: ubuntu-latest
-    if: github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch' && inputs.tag == ''
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7.0.1
@@ -127,3 +131,36 @@ jobs:
         with:
           name: force-release-log
           path: /tmp/release.log
+
+  stage-tag:
+    permissions:
+      id-token: write
+      contents: read
+    name: Stage existing release tag
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch' && inputs.tag != ''
+    steps:
+      - name: Checkout release tag
+        uses: actions/checkout@v7.0.1
+        with:
+          ref: refs/tags/${{ inputs.tag }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 26
+          cache: yarn
+
+      - name: Install packages
+        run: |
+          yarn --immutable
+
+      - name: Build
+        run: |
+          yarn build:ts
+
+      - name: Stage with npm
+        env:
+          TAG: ${{ inputs.tag }}
+        run: |
+          ./bin/stage-publish.sh "${TAG}"
