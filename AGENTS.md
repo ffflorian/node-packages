@@ -182,7 +182,7 @@ GitHub Actions workflow (`.github/workflows/build_test_publish.yml`):
 1. Runs on pushes and PRs to `main`
 2. Steps: install (`yarn --immutable`), build, lint, test
 3. On push to `main`: runs `nx release --skip-publish` and `bin/stage-publish.sh`, which stages only changed packages on npm for approval. The release is skipped if `main` has moved past the built commit (the newer run releases instead); runs on the same ref are serialized via `concurrency`.
-4. `workflow_dispatch` runs the `force-release` job, which releases all packages with a chosen `patch`/`minor`/`major` bump.
+4. `workflow_dispatch` runs the `force-release` job, which releases all packages with a chosen `patch`/`minor`/`major` bump. With the `tag` input set (e.g. `@ffflorian/eslint-config@1.4.4`), it runs the `stage-tag` job instead, which checks out that existing release tag, builds and stages only that package. Use it to stage a version whose staging failed, and to validate a new npm trusted publisher configuration, which expires after 48 hours unless a publish through it succeeds.
 5. Requires `GITHUB_TOKEN` and OIDC for npm auth; checkout uses `fetch-depth: 0` for full git history
 
 ## Code Style
