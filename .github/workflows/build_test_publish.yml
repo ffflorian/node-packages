@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       specifier:
-        description: Version bump to force for all packages
+        description: Version bump to force for all packages (ignored when tag is set)
         type: choice
         options:
           - patch
