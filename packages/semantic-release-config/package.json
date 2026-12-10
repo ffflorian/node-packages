@@ -2,7 +2,7 @@
   "author": "Florian Imdahl <git@ffflorian.de>",
   "description": "@ffflorian's semantic-release configuration",
   "devDependencies": {
-    "oxfmt": "0.80.0"
+    "oxfmt": "0.81.0"
   },
   "exports": {
     ".": "./index.js",
