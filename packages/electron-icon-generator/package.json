@@ -3,7 +3,7 @@
   "bin": "dist/cli.js",
   "dependencies": {
     "commander": "15.1.0",
-    "jimp": "2.2.1",
+    "jimp": "2.3.0",
     "png2icons": "2.0.1"
   },
   "description": "An icon generator to generate all the icon files needed for electron packaging",
