@@ -1,3 +1,10 @@
+## 1.2.4 (2026-12-17)
+
+### 🏡 Chore
+
+- **deps-dev:** bump the oxc group with 2 updates ([#1602](https://github.com/ffflorian/node-packages/pull/1602))
+- **deps-dev:** bump the oxc group with 2 updates ([#1588](https://github.com/ffflorian/node-packages/pull/1588))
+
 ## 1.2.3 (2026-12-03)
 
 ### 🏡 Chore

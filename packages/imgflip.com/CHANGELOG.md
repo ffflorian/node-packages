@@ -1,3 +1,17 @@
+## 3.7.6 (2026-12-17)
+
+### 🩹 Fixes
+
+- **deps:** bump qs from 6.17.1 to 6.17.2  [ci skip] ([#1607](https://github.com/ffflorian/node-packages/pull/1607))
+
+### 🏡 Chore
+
+- **deps-dev:** bump vite from 8.4.1 to 8.4.2 ([#1606](https://github.com/ffflorian/node-packages/pull/1606))
+- **deps-dev:** bump nock from 15.0.6 to 15.0.7 ([#1594](https://github.com/ffflorian/node-packages/pull/1594))
+- **deps-dev:** bump vite from 8.4.0 to 8.4.1 ([#1592](https://github.com/ffflorian/node-packages/pull/1592))
+- **deps-dev:** bump vitest from 5.1.1 to 5.1.2  [ci skip] ([#1577](https://github.com/ffflorian/node-packages/pull/1577))
+- **deps-dev:** bump vite from 8.3.8 to 8.4.0  [ci skip] ([#1578](https://github.com/ffflorian/node-packages/pull/1578))
+
 ## 3.7.5 (2026-12-01)
 
 This was a version bump only for imgflip.com to align it with other projects, there were no code changes.
