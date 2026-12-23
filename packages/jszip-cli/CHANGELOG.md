@@ -1,3 +1,9 @@
+## 3.18.8 (2026-12-23)
+
+### 🩹 Fixes
+
+- **deps:** bump glob from 15.0.3 to 15.0.5  [ci skip] ([#1611](https://github.com/ffflorian/node-packages/pull/1611))
+
 ## 3.18.7 (2026-12-17)
 
 ### 🩹 Fixes
