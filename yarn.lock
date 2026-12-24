@@ -1767,7 +1767,7 @@ __metadata:
     "@types/node": "npm:~26"
     commander: "npm:15.1.0"
     nock: "npm:15.0.7"
-    rimraf: "npm:6.1.4"
+    rimraf: "npm:6.1.5"
     tsx: "npm:4.23.15"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.2"
@@ -1887,7 +1887,7 @@ __metadata:
     commander: "npm:15.1.0"
     http-status-codes: "npm:2.3.0"
     nock: "npm:15.0.7"
-    rimraf: "npm:6.1.4"
+    rimraf: "npm:6.1.5"
     tsx: "npm:4.23.15"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.2"
@@ -2372,6 +2372,13 @@ __metadata:
   version: 1.1.10
   resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.10"
   checksum: 10c0/99b36dc89f185d15202306f5372a5f9246e2df494d6ad5b9226e966579dbc34f028169b9abc6ebdc031583f6099efca88ecb1266d0e74d2ae11eb05100dbbf45
+  languageName: node
+  linkType: hard
+
+"@isaacs/nonrecursive-glob-match@npm:^1.1.8":
+  version: 1.1.9
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.9"
+  checksum: 10c0/4a1db545c06f23d07cfaf329c267cea1818f039096b869e5f85de978df7ebbc9eb59a268773586693f0b3c67330a3467e167277ccd7a178dabdcb3d4de5a54ba
   languageName: node
   linkType: hard
 
@@ -4759,7 +4766,7 @@ __metadata:
     "@types/hapi__hawk": "npm:8.0.7"
     "@types/node": "npm:~26"
     nock: "npm:15.0.7"
-    rimraf: "npm:6.1.4"
+    rimraf: "npm:6.1.5"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.2"
     vitest: "npm:5.1.2"
@@ -5121,7 +5128,7 @@ __metadata:
     "@types/hapi__hawk": "npm:8.0.7"
     "@types/node": "npm:~26"
     nock: "npm:15.0.7"
-    rimraf: "npm:6.1.4"
+    rimraf: "npm:6.1.5"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.2"
     vitest: "npm:5.1.2"
@@ -5294,7 +5301,7 @@ __metadata:
     "@types/node": "npm:~26"
     http-status-codes: "npm:2.3.0"
     nock: "npm:15.0.7"
-    rimraf: "npm:6.1.4"
+    rimraf: "npm:6.1.5"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.2"
     vitest: "npm:5.1.2"
@@ -5645,7 +5652,7 @@ __metadata:
   dependencies:
     "@ffflorian/api-client": "npm:2.7.0"
     "@types/node": "npm:~26"
-    rimraf: "npm:6.1.4"
+    rimraf: "npm:6.1.5"
     typescript: "npm:7.0.2"
   languageName: unknown
   linkType: soft
@@ -5695,7 +5702,7 @@ __metadata:
     "@ffflorian/api-client": "npm:2.7.1"
     "@types/node": "npm:~26"
     nock: "npm:15.0.7"
-    rimraf: "npm:6.1.4"
+    rimraf: "npm:6.1.5"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.2"
     vitest: "npm:5.1.2"
@@ -7154,6 +7161,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"glob@npm:^15.0.3":
+  version: 15.0.9
+  resolution: "glob@npm:15.0.9"
+  dependencies:
+    minimatch: "npm:^11.0.19"
+    path-scurry: "npm:^4.1.4"
+  checksum: 10c0/7b00f74a2428daf5b2c15f2166e2534f17772357e98c4fdf50ec35901e79e77823405d70a5d88312f7a6816f516a175f95b02dbeba1ed1a50b4a0806aad43d3d
+  languageName: node
+  linkType: hard
+
 "glob@npm:^8.1.0":
   version: 8.1.0
   resolution: "glob@npm:8.1.0"
@@ -7462,7 +7479,7 @@ __metadata:
     "@types/qs": "npm:6.15.1"
     nock: "npm:15.0.7"
     qs: "npm:6.17.2"
-    rimraf: "npm:6.1.4"
+    rimraf: "npm:6.1.5"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.2"
     vitest: "npm:5.1.2"
@@ -8340,7 +8357,7 @@ __metadata:
   dependencies:
     "@ffflorian/api-client": "npm:2.7.1"
     "@types/node": "npm:~26"
-    rimraf: "npm:6.1.4"
+    rimraf: "npm:6.1.5"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.2"
     vitest: "npm:5.1.2"
@@ -8795,6 +8812,16 @@ __metadata:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.10"
     brace-expansion: "npm:^5.1.6"
   checksum: 10c0/e65d3680c1f32a573e72171d57558f6a0e89f0921202a2302bebfd2929d401fd59615f8f6cfba8256e8655c5ef61df1ef1768cb420b333a8b3d20a88cb52ab6e
+  languageName: node
+  linkType: hard
+
+"minimatch@npm:^11.0.19":
+  version: 11.0.19
+  resolution: "minimatch@npm:11.0.19"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.8"
+    brace-expansion: "npm:^5.0.12"
+  checksum: 10c0/1af3f2a65a4cf938ce5b27c93c7dbcdf9ad8725031486809b2313af0ec0c1ea50e3bae3f0b48b61b670eb9c1d5807975f8e6f86194a45f00d8eba6042fe9e76d
   languageName: node
   linkType: hard
 
@@ -9263,7 +9290,7 @@ __metadata:
     "@ffflorian/api-client": "npm:2.7.1"
     "@types/node": "npm:~26"
     nock: "npm:15.0.7"
-    rimraf: "npm:6.1.4"
+    rimraf: "npm:6.1.5"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.2"
     vitest: "npm:5.1.2"
@@ -9999,6 +10026,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"path-scurry@npm:^4.1.4":
+  version: 4.1.4
+  resolution: "path-scurry@npm:4.1.4"
+  checksum: 10c0/1b2d384af74caf9ea0d4c0ab97a5c81333648b87b86f94cf6ab9b0d01392218ea6a35854ef4f734a0745d6ed7ae61ca86270dcf62bf491cd8c79b42ee23d37b9
+  languageName: node
+  linkType: hard
+
 "path-type@npm:^4.0.0":
   version: 4.0.0
   resolution: "path-type@npm:4.0.0"
@@ -10542,15 +10576,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rimraf@npm:6.1.4":
-  version: 6.1.4
-  resolution: "rimraf@npm:6.1.4"
+"rimraf@npm:6.1.5":
+  version: 6.1.5
+  resolution: "rimraf@npm:6.1.5"
   dependencies:
-    glob: "npm:^14.0.3"
+    glob: "npm:^15.0.3"
     package-json-from-dist: "npm:^1.0.1"
   bin:
     rimraf: dist/esm/bin.mjs
-  checksum: 10c0/ccad0545c95a76aebe3b1120bc87b2fbc724c81ead08986dce56f28b6579db50a17b557dc813ed2e0f69915e6c2bbf667d294fec8215fc41902d0edd10ad6fbf
+  checksum: 10c0/fdc2cc99c629cb195bbc098f920e608394d37663bddca4100a3b3b6e2be4b838b8711a40433d8f0cf3243d0bcbfbc55d5815ef27082535029c71680292afdf3b
   languageName: node
   linkType: hard
 
@@ -11065,7 +11099,7 @@ __metadata:
     "@ffflorian/api-client": "npm:2.7.1"
     "@types/node": "npm:~26"
     nock: "npm:15.0.7"
-    rimraf: "npm:6.1.4"
+    rimraf: "npm:6.1.5"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.2"
     vitest: "npm:5.1.2"
@@ -11943,7 +11977,7 @@ __metadata:
     "@ffflorian/api-client": "npm:2.7.1"
     "@types/node": "npm:~26"
     nock: "npm:15.0.7"
-    rimraf: "npm:6.1.4"
+    rimraf: "npm:6.1.5"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.2"
     vitest: "npm:5.1.2"
@@ -11965,7 +11999,7 @@ __metadata:
   dependencies:
     "@ffflorian/api-client": "npm:2.7.1"
     "@types/node": "npm:~26"
-    rimraf: "npm:6.1.4"
+    rimraf: "npm:6.1.5"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.2"
     vitest: "npm:5.1.2"
