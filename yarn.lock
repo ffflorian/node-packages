@@ -1667,7 +1667,7 @@ __metadata:
     http-status-codes: "npm:2.3.0"
     logdown: "npm:3.3.1"
     nock: "npm:15.0.7"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.4"
     vitest: "npm:5.1.2"
@@ -1695,7 +1695,7 @@ __metadata:
     commander: "npm:15.1.0"
     jimp: "npm:2.3.0"
     png2icons: "npm:2.0.1"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:7.0.2"
   bin:
     electron-icon-generator: dist/cli.js
@@ -1732,7 +1732,7 @@ __metadata:
     logdown: "npm:3.3.1"
     nock: "npm:15.0.7"
     open: "npm:11.0.4"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.4"
     vitest: "npm:5.1.2"
@@ -1752,7 +1752,7 @@ __metadata:
     http-status-codes: "npm:2.3.0"
     logdown: "npm:3.3.1"
     tsscmp: "npm:1.0.6"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:7.0.2"
   bin:
     https-proxy: dist/cli.js
@@ -1768,7 +1768,7 @@ __metadata:
     commander: "npm:15.1.0"
     nock: "npm:15.0.7"
     rimraf: "npm:6.1.5"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.4"
     vitest: "npm:5.1.2"
@@ -1790,7 +1790,7 @@ __metadata:
     jszip: "npm:3.10.2"
     logdown: "npm:3.3.1"
     progress: "npm:2.0.3"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.4"
     vitest: "npm:5.1.2"
@@ -1806,7 +1806,7 @@ __metadata:
     "@types/ws": "npm:8.18.2"
     commander: "npm:15.1.0"
     masto: "npm:8.0.1"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:7.0.2"
   bin:
     yearprogress: dist/cli.js
@@ -1888,7 +1888,7 @@ __metadata:
     http-status-codes: "npm:2.3.0"
     nock: "npm:15.0.7"
     rimraf: "npm:6.1.5"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.4"
     vitest: "npm:5.1.2"
@@ -5687,7 +5687,7 @@ __metadata:
     commander: "npm:15.1.0"
     compare-versions: "npm:6.1.1"
     crates.io: "npm:2.6.5"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:7.0.2"
   bin:
     crates-updater: dist/cli.js
@@ -5986,7 +5986,7 @@ __metadata:
     nock: "npm:15.0.7"
     semver: "npm:7.8.6"
     table: "npm:6.10.2"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.4"
     vitest: "npm:5.1.2"
@@ -6689,7 +6689,7 @@ __metadata:
     jszip: "npm:3.10.2"
     protobufjs: "npm:8.8.1"
     protobufjs-cli: "npm:2.7.1"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:7.0.2"
   languageName: unknown
   linkType: soft
@@ -9011,7 +9011,7 @@ __metadata:
     commander: "npm:15.1.0"
     nock: "npm:15.0.7"
     ntpclient: "npm:1.18.4"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.4"
     vitest: "npm:5.1.2"
@@ -9310,7 +9310,7 @@ __metadata:
   resolution: "ntpclient@workspace:packages/ntpclient"
   dependencies:
     commander: "npm:15.1.0"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.4"
     vitest: "npm:5.1.2"
@@ -10066,7 +10066,7 @@ __metadata:
   resolution: "pixelflut@workspace:packages/pixelflut"
   dependencies:
     "@types/node": "npm:~26"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.4"
     vitest: "npm:5.1.2"
@@ -10286,7 +10286,7 @@ __metadata:
     commander: "npm:15.1.0"
     logdown: "npm:3.3.1"
     npm-packlist: "npm:11.3.2"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:7.0.2"
   bin:
     publish-flat: dist/cli.js
@@ -10747,7 +10747,7 @@ __metadata:
   dependencies:
     clipboardy: "npm:5.3.2"
     commander: "npm:15.1.0"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:7.0.2"
     vite: "npm:8.4.4"
     vitest: "npm:5.1.2"
@@ -11486,9 +11486,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tsx@npm:4.23.15":
-  version: 4.23.15
-  resolution: "tsx@npm:4.23.15"
+"tsx@npm:4.23.16":
+  version: 4.23.16
+  resolution: "tsx@npm:4.23.16"
   dependencies:
     esbuild: "npm:~0.28.0"
     fsevents: "npm:~2.3.3"
@@ -11497,7 +11497,7 @@ __metadata:
       optional: true
   bin:
     tsx: dist/cli.mjs
-  checksum: 10c0/3c5fc53e578da87d3a63565286b1ecbb0e01b9bb646daec1957294ef890d14f22cc67bb4b09b5daffab0e7ce0217b1e7645393feb0f524b1ddf26ae9595d7e75
+  checksum: 10c0/6ed1322e3ddcf7bbed66c8a70ae80fb7408a70611ac2b92211b6de0e23fc1c4baed1c82af5aac8b88541faa0a4961bd51c6b57582d6dac65e9c40cfe5a8fdfad
   languageName: node
   linkType: hard
 
@@ -12218,7 +12218,7 @@ __metadata:
   dependencies:
     "@types/node": "npm:~26"
     commander: "npm:15.1.0"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:7.0.2"
   bin:
     which-os: dist/cli.js
