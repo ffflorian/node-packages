@@ -3,7 +3,7 @@
   "description": "@ffflorian's oxfmt configuration",
   "devDependencies": {
     "oxfmt": "0.83.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "files": [
     "dist",
