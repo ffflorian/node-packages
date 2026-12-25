@@ -8,7 +8,7 @@
     "@types/node": "~26",
     "eslint": "10.17.0",
     "eslint-plugin-perfectionist": "5.14.0",
-    "lefthook": "2.3.2",
+    "lefthook": "2.3.3",
     "nx": "24.1.1",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
