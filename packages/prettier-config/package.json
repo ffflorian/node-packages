@@ -2,7 +2,7 @@
   "author": "Florian Imdahl <git@ffflorian.de>",
   "description": "@ffflorian's prettier configuration",
   "devDependencies": {
-    "prettier": "3.10.2"
+    "prettier": "3.10.3"
   },
   "exports": "./index.js",
   "files": [
