@@ -1693,7 +1693,7 @@ __metadata:
   dependencies:
     "@types/pngjs": "npm:6.0.5"
     commander: "npm:15.1.0"
-    jimp: "npm:2.3.0"
+    jimp: "npm:2.3.1"
     png2icons: "npm:2.0.1"
     tsx: "npm:4.23.16"
     typescript: "npm:7.1.2"
@@ -2389,419 +2389,422 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jimp/core@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/core@npm:2.3.0"
+"@jimp/core@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/core@npm:2.3.1"
   dependencies:
-    "@jimp/file-ops": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
-    "@jimp/utils": "npm:2.3.0"
-    await-to-js: "npm:^3.0.0"
+    "@jimp/file-ops": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
+    "@jimp/utils": "npm:2.3.1"
     buffer: "npm:^6.0.3"
     exif-parser: "npm:^0.1.12"
-    fflate: "npm:^0.8.3"
     file-type: "npm:^22.3.0"
     mime: "npm:3"
-  checksum: 10c0/ed5de43f74bbc8a010ba02472b46ea4a7c8c24d54822f5eab9754a7b2d2c8a9007f5efacaac588c0a804763294807b6e0cd4a1f7eea117b79e28710ba122cc52
+    pako: "npm:^1.0.11"
+  checksum: 10c0/748ea275b7db7971c98d0df818eb3d7dab855947f1c7f84b4f3abddcd29978fa134649d23ea0896de81bce9a3d129260e9bf753e8de920624550137725633482
   languageName: node
   linkType: hard
 
-"@jimp/diff@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/diff@npm:2.3.0"
+"@jimp/diff@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/diff@npm:2.3.1"
   dependencies:
-    "@jimp/plugin-resize": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
-    "@jimp/utils": "npm:2.3.0"
-    pixelmatch: "npm:^5.3.0"
+    "@jimp/plugin-resize": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
+    "@jimp/utils": "npm:2.3.1"
     zod: "npm:^4.6.7"
-  checksum: 10c0/975cb997be12e6151ff16ec803a6642ceae0e45abd6302e3705f3a3adf3f515356b9b54822148d46458238515ac430b4e269f1b71f537f826ba36c22997435cc
+  checksum: 10c0/a2cb20ca8e4f49648277a02bc2ec61f88233ca13f72cf22de9c0c7a80e7d3dc07814fbfdc779663681f9f9e616e7b2525420ebe09a375c0ab31d52f78faeebba
   languageName: node
   linkType: hard
 
-"@jimp/file-ops@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/file-ops@npm:2.3.0"
-  checksum: 10c0/bdb5b8b6b6c1ea8acf7b1ed223754d167f3c061b2856cfbc4d88290a55f5a37c2ecf204e3cf465ae83a0ba331ff4bac4edcbafe25974183a1847c220564ac642
+"@jimp/file-ops@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/file-ops@npm:2.3.1"
+  checksum: 10c0/bb927c1a43197580d9031e84b6e89834e9a2156aa50d2a1d8b444f1ac49d272b5848103853596c5a73550a14722b6c33891d2f736c8001a6ec0073127f60d25d
   languageName: node
   linkType: hard
 
-"@jimp/jpeg-js@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/jpeg-js@npm:2.3.0"
-  checksum: 10c0/41a4f0b47ef3e76abee1323f6cc1821a91686a6b80f858f4cf151f80e4a596738c2f58d00123a3cef36a6a3fb95ae4401711d19b36755dcbe7d3366d78047670
+"@jimp/image-q@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/image-q@npm:2.3.1"
+  checksum: 10c0/de9bd3d23c4533ad22a1fd481a7256291ef0d4c9d13d2187ea28c4ab6f64103a5b58fddb18d2818da7b1b3ebbf1a7980deca37cbc7b1a806ac797e6c99246ae0
   languageName: node
   linkType: hard
 
-"@jimp/js-bmp@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/js-bmp@npm:2.3.0"
+"@jimp/jpeg-js@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/jpeg-js@npm:2.3.1"
+  checksum: 10c0/6c943c55e3674721bfce10bc3b484e45a15d69b1d98b91708f1963e234dbd6a123ddc936f8a1620f26df1d2efdbaf3c6bd8582641a2cf97b1433269220ace4b3
+  languageName: node
+  linkType: hard
+
+"@jimp/js-bmp@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/js-bmp@npm:2.3.1"
   dependencies:
-    "@jimp/core": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
-    "@jimp/utils": "npm:2.3.0"
+    "@jimp/core": "npm:2.3.1"
+    "@jimp/image-q": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
+    "@jimp/utils": "npm:2.3.1"
     bmp-ts: "npm:^1.2.0"
-    image-q: "npm:^4.0.0"
-  checksum: 10c0/271b252f196fe0b6824a6236342bac6ead8f350eb1e1d49973266c5cbd3a0813735de69f83e81dae24e013f7aa8bc8bc1342b769d69c633b055e7346ba3ef2ca
+  checksum: 10c0/f49cc882bd4ce903d93840fd3f73cbd506e2e0aef639d61b907c9ed4992d03df11d874d2f07d059a7c9fc89315fa1b982cd141232e037752c82915387971d245
   languageName: node
   linkType: hard
 
-"@jimp/js-gif@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/js-gif@npm:2.3.0"
+"@jimp/js-gif@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/js-gif@npm:2.3.1"
   dependencies:
-    "@jimp/core": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
+    "@jimp/core": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
     buffer: "npm:^6.0.3"
-  checksum: 10c0/b21e44bde844fbc07c6444894d107641013714306fb80a71b293a942ac26deaeaa24346d6024d16af8ad06a3412abeb9cab4741f8ab9fa832e867d144b617577
+  checksum: 10c0/db118f8afce9e5adf3b9326da02c93ffe01a2fb879e7bff9cfd29051d92105be94e11263d048e58025e312e8b1924866705ec47789d99a2381f250802c41a9b5
   languageName: node
   linkType: hard
 
-"@jimp/js-ico@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/js-ico@npm:2.3.0"
+"@jimp/js-ico@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/js-ico@npm:2.3.1"
   dependencies:
-    "@jimp/js-png": "npm:2.3.0"
-    "@jimp/plugin-resize": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
+    "@jimp/js-png": "npm:2.3.1"
+    "@jimp/plugin-resize": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
     bmp-ts: "npm:^1.2.0"
     buffer: "npm:^6.0.3"
-  checksum: 10c0/438e7f5fb54082f711f96be5fb283d1f5485ba96cdc890b6493f13319d450c82ee79c8dd229d8f6fb71c80fae0eda201610e939537c9b45797481e4f798fbd0d
+  checksum: 10c0/d673f8c6cd7d7db702b33a4b1cd9b5aa39b1f3ff9e05ebf47f0e429c9f87ec18fa8f3275fd853e8bef42fda5463534148627e048f2f47f6f7035226b9aeadc0f
   languageName: node
   linkType: hard
 
-"@jimp/js-jpeg@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/js-jpeg@npm:2.3.0"
+"@jimp/js-jpeg@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/js-jpeg@npm:2.3.1"
   dependencies:
-    "@jimp/core": "npm:2.3.0"
-    "@jimp/jpeg-js": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
-  checksum: 10c0/79f28a898a43958ce8826f06dd166e97227c32567840b2634abc7ed77ebe941e56a2cc47396ef4e0cb998ea785f38c7492fd6af9ec08e8143b778e70a0440d55
+    "@jimp/core": "npm:2.3.1"
+    "@jimp/jpeg-js": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
+  checksum: 10c0/de4fbc129ccaf7266f5c1ca5568c84c01c514f6fca6462ee572753a336d733d249a5e44f0f3bb207ca5b64f1eb2db341c8f47f3884c39df4c62af2a64ff4c3ab
   languageName: node
   linkType: hard
 
-"@jimp/js-png@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/js-png@npm:2.3.0"
+"@jimp/js-png@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/js-png@npm:2.3.1"
   dependencies:
-    "@jimp/core": "npm:2.3.0"
-    "@jimp/pngjs": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
-  checksum: 10c0/61aed8f1b6b9eb4b78d067f8e93dd7012ac3e577e9e46b1c0d0e3d4eba7696a137c56dc81d784224f69c16cfe05b1d64d642751680dc19883d04d57ee6cb9af3
+    "@jimp/core": "npm:2.3.1"
+    "@jimp/pngjs": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
+  checksum: 10c0/508f83cfbfd47cbf59fdbc3e41ecf4f4f2b925818d6c118e917a6ac087a16d7b7f2af3ca025a32d945c3a755fb7c4f09bae3dd9656bb184bd07edb68f024e95c
   languageName: node
   linkType: hard
 
-"@jimp/js-tiff@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/js-tiff@npm:2.3.0"
+"@jimp/js-tiff@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/js-tiff@npm:2.3.1"
   dependencies:
-    "@jimp/core": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
+    "@jimp/core": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
     buffer: "npm:^6.0.3"
     utif2: "npm:^4.1.0"
-  checksum: 10c0/7ec86f1935669b9a65ffab2948be35aa6f85a1a246685635907be9e8878d91401732486cec417a630a2e9358564a19a7f22c2ae9850799a446d0262515b0931f
+  checksum: 10c0/45e233374b3f33aeb96dd9d83e460a3f86bd738ad2305c58fd82a14037c27ce80472756a6112d4753285dc77b5f0bcd452f88c538a8a77d87eb6833283962fc5
   languageName: node
   linkType: hard
 
-"@jimp/plugin-blit@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-blit@npm:2.3.0"
+"@jimp/plugin-blit@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-blit@npm:2.3.1"
   dependencies:
-    "@jimp/types": "npm:2.3.0"
-    "@jimp/utils": "npm:2.3.0"
+    "@jimp/types": "npm:2.3.1"
+    "@jimp/utils": "npm:2.3.1"
     zod: "npm:^4.6.7"
-  checksum: 10c0/a84e3d7aae868b3e616dd7a58cdcc85d9fcaaa5f4129f9d11a6bad12d4d3ef400047e4b0972e342ce78cdb8dbbc640fb0866e242dfafb097b99bc33f1798e089
+  checksum: 10c0/b418b50d096836280588b18a4cfd32c1b070c24312cff4d76bcdcf6c87ef98d8e2dbd952c28e9ff23e152a4c8afbcd6b8c50bbdaa1fe96c1cb6551e3cfed7b20
   languageName: node
   linkType: hard
 
-"@jimp/plugin-blur@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-blur@npm:2.3.0"
+"@jimp/plugin-blur@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-blur@npm:2.3.1"
   dependencies:
-    "@jimp/core": "npm:2.3.0"
-    "@jimp/utils": "npm:2.3.0"
+    "@jimp/core": "npm:2.3.1"
+    "@jimp/utils": "npm:2.3.1"
     zod: "npm:^4.6.7"
-  checksum: 10c0/f050a2461b9ac7c8b12326b4be6aa4c8ca5cc36dcaa3dae946a77dc40374aa9798c7a0f8ea744ad87d118ed8c5b9bed0d8183a5a02b1b751c06094cb908f3c84
+  checksum: 10c0/43665cb7cb9c63388342f55d6c04f8d9d2f624eb600139e6ae258d47e55ef5e52614cece8abab645c9dda1648ad63cb29f4bbdb09069f20f50d5ee9717ec50fe
   languageName: node
   linkType: hard
 
-"@jimp/plugin-border@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-border@npm:2.3.0"
+"@jimp/plugin-border@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-border@npm:2.3.1"
   dependencies:
-    "@jimp/types": "npm:2.3.0"
-    "@jimp/utils": "npm:2.3.0"
+    "@jimp/types": "npm:2.3.1"
+    "@jimp/utils": "npm:2.3.1"
     buffer: "npm:^6.0.3"
     zod: "npm:^4.6.7"
-  checksum: 10c0/90fa245848d259096aa90eed3ded8b3299c9de7103c91f99c1c1f13002041fa78e284cbfff4340a4ea5d4601b2b40d75996e05adc2f18090d35d3479ccdfa9df
+  checksum: 10c0/a128cf4e8a53def4c51cbcaee82707237655dd2fe142e3bb68def7811f5876266aff51d530ecd6e4f734f49c51a45245d63d7440ab55fcd853ebef5a17ce9bdd
   languageName: node
   linkType: hard
 
-"@jimp/plugin-circle@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-circle@npm:2.3.0"
+"@jimp/plugin-circle@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-circle@npm:2.3.1"
   dependencies:
-    "@jimp/types": "npm:2.3.0"
+    "@jimp/types": "npm:2.3.1"
     zod: "npm:^4.6.7"
-  checksum: 10c0/cc618effa7cdf1c695d9510e2e48e5e7522ce5930985f818ea1e3c3fcc730f80af1942e489eba7901f1adf752018c72e7e7f7a43b8ccd39c931df9d335c88dbf
+  checksum: 10c0/ba062cd3ec96697cda7e2700a095d4498222bf028fc27b3b1f8c10f54f68decc8bcb98c6da71152e21509a2f84b62fbbc8e34f32ccafdb3aa5299cb4c90be9f9
   languageName: node
   linkType: hard
 
-"@jimp/plugin-color@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-color@npm:2.3.0"
+"@jimp/plugin-color@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-color@npm:2.3.1"
   dependencies:
-    "@jimp/core": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
-    "@jimp/utils": "npm:2.3.0"
+    "@jimp/core": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
+    "@jimp/utils": "npm:2.3.1"
     buffer: "npm:^6.0.3"
     zod: "npm:^4.6.7"
-  checksum: 10c0/b79b52b052f4a39ec538e59e85027a29d51141c6adc5408c41e08296a00e21b77c0eed85b9cb541044d57953ee738a080ce7af22d9acf908c6bb592d4d4a3e59
+  checksum: 10c0/85b66f70ce8e7445eec465bde81f4efe242821ff8e01cc93934479e17c8353a1532a2e831af4bf1c558766598a5123e6e91948c01435408420a8998cadd2d453
   languageName: node
   linkType: hard
 
-"@jimp/plugin-contain@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-contain@npm:2.3.0"
+"@jimp/plugin-contain@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-contain@npm:2.3.1"
   dependencies:
-    "@jimp/core": "npm:2.3.0"
-    "@jimp/plugin-blit": "npm:2.3.0"
-    "@jimp/plugin-resize": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
-    "@jimp/utils": "npm:2.3.0"
+    "@jimp/core": "npm:2.3.1"
+    "@jimp/plugin-blit": "npm:2.3.1"
+    "@jimp/plugin-resize": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
+    "@jimp/utils": "npm:2.3.1"
     zod: "npm:^4.6.7"
-  checksum: 10c0/027db33be682993d84984b2a6ed743371cd5a8720479ff60b68dc966a5178bf165067c0bae9df7d71b8f2cc66754dc7ba372fe86550ddc5750f90a86203de87d
+  checksum: 10c0/86d058cd681381f058487d5301b41ddf716c8b4e37794aface55115b6171e515271fa4078d6db0b3989f240d8b43e287589894f6dc263e369270fb496b590714
   languageName: node
   linkType: hard
 
-"@jimp/plugin-cover@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-cover@npm:2.3.0"
+"@jimp/plugin-cover@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-cover@npm:2.3.1"
   dependencies:
-    "@jimp/core": "npm:2.3.0"
-    "@jimp/plugin-crop": "npm:2.3.0"
-    "@jimp/plugin-resize": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
+    "@jimp/core": "npm:2.3.1"
+    "@jimp/plugin-crop": "npm:2.3.1"
+    "@jimp/plugin-resize": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
     zod: "npm:^4.6.7"
-  checksum: 10c0/1509e7cdc560dabcd0fb2055cc575d5e64eb618be5a9f83a57c4bf96f5b63b8a7988cc42d067a4d6f3651700cd4c1bbb98fff9d62a4fda30d760c8e2e0afe814
+  checksum: 10c0/a2dab310527bb6537c161f89168de9bfad11f1bcdb986f88430119b9ab448db14d9cdfed32b4926132fdda53c89c718f4bc611e9061dae54edeec27a08bff93d
   languageName: node
   linkType: hard
 
-"@jimp/plugin-crop@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-crop@npm:2.3.0"
+"@jimp/plugin-crop@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-crop@npm:2.3.1"
   dependencies:
-    "@jimp/core": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
-    "@jimp/utils": "npm:2.3.0"
+    "@jimp/core": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
+    "@jimp/utils": "npm:2.3.1"
     buffer: "npm:^6.0.3"
     zod: "npm:^4.6.7"
-  checksum: 10c0/6fbd549d9c5b320b94ac89106ab09b8d2a010043ee35dcd236b9daa44caf4cc927ab83958a7fc6897dbe05de5d1ad9703fda931267bb576b76f78afaacf199ba
+  checksum: 10c0/966e595677f6ff6596db902bb81b5f23da92fb09b3d80dfb1a5faadc9371a5dc7f873fc5c572975d74222262dc765cc862e8668eaa4e34e9f202ea2462549521
   languageName: node
   linkType: hard
 
-"@jimp/plugin-displace@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-displace@npm:2.3.0"
+"@jimp/plugin-displace@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-displace@npm:2.3.1"
   dependencies:
-    "@jimp/types": "npm:2.3.0"
-    "@jimp/utils": "npm:2.3.0"
+    "@jimp/types": "npm:2.3.1"
+    "@jimp/utils": "npm:2.3.1"
     zod: "npm:^4.6.7"
-  checksum: 10c0/06205bc0b8c0f1a5c89282ed28073181e02fb82a8442d807fbb52d7134bba1c8184366b873422aa8fe59e1ae6034ce2327dc04202339f1c08c57dec4cb37ba86
+  checksum: 10c0/64486c05e61e1233d96e2945897c2449d8badfd33d003a1980590527bb559b5bcd9c3507458b4cc362bd64b4eb2a2c540d29f019c708f8d8db763e64718a6222
   languageName: node
   linkType: hard
 
-"@jimp/plugin-dither@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-dither@npm:2.3.0"
+"@jimp/plugin-dither@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-dither@npm:2.3.1"
   dependencies:
-    "@jimp/types": "npm:2.3.0"
+    "@jimp/types": "npm:2.3.1"
     zod: "npm:^4.6.7"
-  checksum: 10c0/01e04c834974a1acd9780d57596231a330a3903f3fbb7065b261f609676e5bfc33194ee78c61a5f724e8a3e65c2a9c75a76c30a5423dbd7d24abe0c44ad37234
+  checksum: 10c0/309717d59526eb7c52c3b72aa4e4121e64fdb87d0a3993d3568b87ab3044b2cf9756b2b3aead9ac65ed60c6d709d350c29c0c064ac15f6767e35a8e7c30d3736
   languageName: node
   linkType: hard
 
-"@jimp/plugin-draw@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-draw@npm:2.3.0"
+"@jimp/plugin-draw@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-draw@npm:2.3.1"
   dependencies:
-    "@jimp/types": "npm:2.3.0"
-    "@jimp/utils": "npm:2.3.0"
+    "@jimp/types": "npm:2.3.1"
+    "@jimp/utils": "npm:2.3.1"
     zod: "npm:^4.6.7"
-  checksum: 10c0/7d3a41539b41dfa4109532dcc3ad3ae7bcd5252b6c41387fa4487938ec6ad2f76ea6c8178dabaf116d598c4afe4923c26ce79f18b40737904b5d168a3a1e4bf1
+  checksum: 10c0/1f68493217d474fe38ae423560838b62e3bd13af38dc3c9d2cd39050113818488304baf8e61b8d3f715fcd467c19243dd799656404fcdc890747b66aae200966
   languageName: node
   linkType: hard
 
-"@jimp/plugin-fisheye@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-fisheye@npm:2.3.0"
+"@jimp/plugin-fisheye@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-fisheye@npm:2.3.1"
   dependencies:
-    "@jimp/types": "npm:2.3.0"
-    "@jimp/utils": "npm:2.3.0"
+    "@jimp/types": "npm:2.3.1"
+    "@jimp/utils": "npm:2.3.1"
     zod: "npm:^4.6.7"
-  checksum: 10c0/756eacc87573a4cb01184ae9b089bc750a79813aff0fd39a9038a60e22e98b7032ae0fb2d48a2af6d24d916d48258529c7f6ea0a83f1aa499f790b10bf185a32
+  checksum: 10c0/ecc2f662a5c8198c7b834581ddb426456f3ac930c04cf86074f85afb03aa604379e59e3097b752ac297d1964236c760ddcd2eb3a3133e5c26525b6818b945cd9
   languageName: node
   linkType: hard
 
-"@jimp/plugin-flip@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-flip@npm:2.3.0"
+"@jimp/plugin-flip@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-flip@npm:2.3.1"
   dependencies:
-    "@jimp/types": "npm:2.3.0"
+    "@jimp/types": "npm:2.3.1"
     buffer: "npm:^6.0.3"
     zod: "npm:^4.6.7"
-  checksum: 10c0/27f0bd188e0a199b7dbca3d89372b2550a1cfe64ffea9b2ab6b7a1e5459226d3f90dff95d49c2906b0016ebc18e8379b925204f0d034d57459a17f6ce8c19028
+  checksum: 10c0/c77844ec546e6584b6963d126345cbe62e155f6d900328ef8d1d078168c6b0bd50a50410b1be3a755ea3d53d62dfabc660622b69a190cc3ae2eb13a55b2f2eb8
   languageName: node
   linkType: hard
 
-"@jimp/plugin-hash@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-hash@npm:2.3.0"
+"@jimp/plugin-hash@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-hash@npm:2.3.1"
   dependencies:
-    "@jimp/core": "npm:2.3.0"
-    "@jimp/js-bmp": "npm:2.3.0"
-    "@jimp/js-jpeg": "npm:2.3.0"
-    "@jimp/js-png": "npm:2.3.0"
-    "@jimp/js-tiff": "npm:2.3.0"
-    "@jimp/plugin-resize": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
-    "@jimp/utils": "npm:2.3.0"
+    "@jimp/core": "npm:2.3.1"
+    "@jimp/js-bmp": "npm:2.3.1"
+    "@jimp/js-jpeg": "npm:2.3.1"
+    "@jimp/js-png": "npm:2.3.1"
+    "@jimp/js-tiff": "npm:2.3.1"
+    "@jimp/plugin-resize": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
+    "@jimp/utils": "npm:2.3.1"
     any-base: "npm:^1.1.0"
     zod: "npm:^4.6.7"
-  checksum: 10c0/ab6cbd60a5c39962bd5b8eeee897d91b2b9116e787e92fa32dba801def189da8cf7c17e3dc1270c2550b8497ea540abd93f15735da377832e88327356205ffda
+  checksum: 10c0/74200f6144363a4b04a0ae8875dcf01116e0904cc863d2c5428d117f8d8e550fec94d2051e63dcd3d874e0b5c793eed9d9a61f8702cc1c7b8c54599cbabb2bd5
   languageName: node
   linkType: hard
 
-"@jimp/plugin-lut@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-lut@npm:2.3.0"
+"@jimp/plugin-lut@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-lut@npm:2.3.1"
   dependencies:
-    "@jimp/types": "npm:2.3.0"
+    "@jimp/types": "npm:2.3.1"
     zod: "npm:^4.6.7"
-  checksum: 10c0/2ba8f8f1ffba3a89dbefa375cca2ddde841151c2440c39cdfeaa6cec9e3b223da77770c8d2ac90b61d44322fe8d97b6bfbb18bd059fb1ece8c86853d8a23e83f
+  checksum: 10c0/f7940fd7d577345df7baa8b8bfee4f99d2aa1bc1ec986f7d0e028e38f45808bcbad25edfab7f54ea11a6ee5810578834265b3a73ce53d30f24de38fa3dbd7f9d
   languageName: node
   linkType: hard
 
-"@jimp/plugin-mask@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-mask@npm:2.3.0"
+"@jimp/plugin-mask@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-mask@npm:2.3.1"
   dependencies:
-    "@jimp/types": "npm:2.3.0"
+    "@jimp/types": "npm:2.3.1"
     zod: "npm:^4.6.7"
-  checksum: 10c0/a46d424dadf59cfd62fdc5ac8326b39fb981b4d7ba7aeb4ffe10624ffdcb0a2a79461fb03a619681d9895d97700f0c9e63dd15e230af5b6d5c6afbf375b66cd2
+  checksum: 10c0/b0873f17cc75d3c9914671f167d57b323e158b6fcef9ee21d62d365325f1aa77dd04543d982848127f34e7e0a0c4f7375f12f9b61b550802bb736b2fbad675d2
   languageName: node
   linkType: hard
 
-"@jimp/plugin-morphology@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-morphology@npm:2.3.0"
+"@jimp/plugin-morphology@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-morphology@npm:2.3.1"
   dependencies:
-    "@jimp/types": "npm:2.3.0"
+    "@jimp/types": "npm:2.3.1"
     zod: "npm:^4.6.7"
-  checksum: 10c0/95c9a96e49f00553ee75715f1a854d7bde1f7fb851c0d4fe4457614b6e4523e157135086689d2c41e2e78403d75a89d458114fe7f45e23c4831ca44e4f04a9b8
+  checksum: 10c0/1c67361851010f9da163384d2695fc9bbb42a7f97706a344b17b0fd32c07f6b203b2e4e24d11a1b41b49bc4db6997b292507c395e960704ee32e93b21aa6fe65
   languageName: node
   linkType: hard
 
-"@jimp/plugin-print@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-print@npm:2.3.0"
+"@jimp/plugin-print@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-print@npm:2.3.1"
   dependencies:
-    "@jimp/core": "npm:2.3.0"
-    "@jimp/js-jpeg": "npm:2.3.0"
-    "@jimp/js-png": "npm:2.3.0"
-    "@jimp/plugin-blit": "npm:2.3.0"
-    "@jimp/plugin-draw": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
+    "@jimp/core": "npm:2.3.1"
+    "@jimp/js-jpeg": "npm:2.3.1"
+    "@jimp/js-png": "npm:2.3.1"
+    "@jimp/plugin-blit": "npm:2.3.1"
+    "@jimp/plugin-draw": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
     buffer: "npm:^6.0.3"
     opentype.js: "npm:^2.0.0"
     parse-bmfont-ascii: "npm:^1.0.6"
     parse-bmfont-binary: "npm:^1.0.6"
-    parse-bmfont-xml: "npm:^1.1.6"
-    simple-xml-to-json: "npm:^1.2.7"
     zod: "npm:^4.6.7"
-  checksum: 10c0/b0619649ff61f814567edf558e2e3c45e017165fef8c975804c325556a8a746dae14b2a271a03c1a5db9b5a9eed250c7415b1bd5622c3b33a7335835c9256491
+  checksum: 10c0/b35d4024442f53723354d7b1b3b3e6407511d2322cd4457f2d12df9a7c9e5802962afc4b175b4699c8ed6ff6fb974473763d843bb583cf5c409997b4375cba51
   languageName: node
   linkType: hard
 
-"@jimp/plugin-quantize@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-quantize@npm:2.3.0"
+"@jimp/plugin-quantize@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-quantize@npm:2.3.1"
   dependencies:
-    buffer: "npm:^6.0.3"
-    image-q: "npm:^4.0.0"
-    zod: "npm:^4.6.7"
-  checksum: 10c0/d4fc946b36d8d6b64fec5f3c1327cb59b918fb2a3c67705ee1275407dc1300956fe51962556a740f6bb0d02f8f5afb2b0c1265669bb15d1e0e566bd1aa720e7a
-  languageName: node
-  linkType: hard
-
-"@jimp/plugin-resize@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-resize@npm:2.3.0"
-  dependencies:
-    "@jimp/core": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
+    "@jimp/image-q": "npm:2.3.1"
     buffer: "npm:^6.0.3"
     zod: "npm:^4.6.7"
-  checksum: 10c0/9c15e3262c4d7bfb9ae1cecbe29805bfc60478e952b2d7b0a4a7d315ff9f62f44eddf19474f0979d440e612d1a3134f235d27bf3e73a951a66943861c11c5683
+  checksum: 10c0/f513b5f2e4191956eadefd93bb92bfe92aca141bbce938dea7c040f4f3fa8d7c9a1b43425a5d930f74cabba3162654b5a0b23736f55ea8d34d04d85160a2bebf
   languageName: node
   linkType: hard
 
-"@jimp/plugin-rotate@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-rotate@npm:2.3.0"
+"@jimp/plugin-resize@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-resize@npm:2.3.1"
   dependencies:
-    "@jimp/core": "npm:2.3.0"
-    "@jimp/plugin-resize": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
-    "@jimp/utils": "npm:2.3.0"
+    "@jimp/core": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
     buffer: "npm:^6.0.3"
     zod: "npm:^4.6.7"
-  checksum: 10c0/4f9a6b243b2cfbc7f4230f29052b1eb73cba83c8934deb833070c86e4e8d50385fa8793af488b7a53720cf3a1d4f712b247fb757d331a8852943f96fb416e6ec
+  checksum: 10c0/c3f0370582878e2ca8a122562b40f4fbd32a2538ab2fe432e5baf21886399ab6d4e5ba1ac2a70ff3acd1fcbb6e531093f524037f0a278f9ac61e7c45ae583af1
   languageName: node
   linkType: hard
 
-"@jimp/plugin-threshold@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/plugin-threshold@npm:2.3.0"
+"@jimp/plugin-rotate@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-rotate@npm:2.3.1"
   dependencies:
-    "@jimp/core": "npm:2.3.0"
-    "@jimp/plugin-color": "npm:2.3.0"
-    "@jimp/plugin-hash": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
-    "@jimp/utils": "npm:2.3.0"
+    "@jimp/core": "npm:2.3.1"
+    "@jimp/plugin-resize": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
+    "@jimp/utils": "npm:2.3.1"
+    buffer: "npm:^6.0.3"
     zod: "npm:^4.6.7"
-  checksum: 10c0/37e0b19510d2d305793fb60372fe9cfe8881f85fc810ac969f7d31e7857de301565594465c5298d11b4f0a7bbe9b3984f39862047078f656c8017bf336753181
+  checksum: 10c0/bef7c76a1ef2e59e388c192c968aca33394e1a51336a502371c8f279dbe30224a9ba8a6457bee729d76fe3bd34ffbae3dcf0ccbbe72cd5b9ae184812ba05cca9
   languageName: node
   linkType: hard
 
-"@jimp/pngjs@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/pngjs@npm:2.3.0"
+"@jimp/plugin-threshold@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/plugin-threshold@npm:2.3.1"
   dependencies:
-    pako: "npm:^3.0.3"
-  checksum: 10c0/6ad9b76a45a58d8f3b142275a6189d92cf8690e62754aad17c3e2ee17a6afdabb2af42940ccd57b3ad23c4f4df4786b26c7ca40dd962b22393507b81a85c7353
+    "@jimp/core": "npm:2.3.1"
+    "@jimp/plugin-color": "npm:2.3.1"
+    "@jimp/plugin-hash": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
+    "@jimp/utils": "npm:2.3.1"
+    zod: "npm:^4.6.7"
+  checksum: 10c0/6100205698d4a13e738cf1d37036265d9eedc3f0d9ddf0a391b994cecfafdda28e8b555ff631654b1f770ecfe2ec99a5d82d2613b2b2ebd16d99a1d4646ac8c8
   languageName: node
   linkType: hard
 
-"@jimp/types@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/types@npm:2.3.0"
+"@jimp/pngjs@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/pngjs@npm:2.3.1"
+  dependencies:
+    pako: "npm:^1.0.11"
+  checksum: 10c0/9f88158fe2fe02fa50bad256b5c4c2c4f4c110fc08b551c2f2c7d2592e95092700740479be3b6c8f3ab6e10acbac72f53dafcc1d352b6604248a46ba526b810b
+  languageName: node
+  linkType: hard
+
+"@jimp/types@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/types@npm:2.3.1"
   dependencies:
     zod: "npm:^4.6.7"
-  checksum: 10c0/d3d2c0e0ff074b1fd9ce226eb0056e854cb3fdb89cf96f79679045af229132a9623e041c45f42cb535e6617d3fb5b428441688371aba98bdc0e0a8701bd395ad
+  checksum: 10c0/f479cc730cb2e822a2456f985175ddcccb7c2bc19d88eacad739533bc10d011f669eca27144f1684f22e1523f09d5fcde8a26180eb2129c3c1be58660e1a1b56
   languageName: node
   linkType: hard
 
-"@jimp/utils@npm:2.3.0":
-  version: 2.3.0
-  resolution: "@jimp/utils@npm:2.3.0"
+"@jimp/utils@npm:2.3.1":
+  version: 2.3.1
+  resolution: "@jimp/utils@npm:2.3.1"
   dependencies:
-    "@jimp/types": "npm:2.3.0"
+    "@jimp/types": "npm:2.3.1"
     buffer: "npm:^6.0.3"
     tinycolor2: "npm:^1.6.0"
     zod: "npm:^4.6.7"
-  checksum: 10c0/021f15033c3d86cd868ee0e985bbb9c8a4457eb87c9a103d3ec149d9ad0b5a0f03306b74b0928b86e1291ad947739317fda91a0df22f3e7f697ef10defc6bdd2
+  checksum: 10c0/624d332aefb8cd43ea122be1d1819c133a9d9283333acc4b465a8efba59d961b2adc8b7caef1e533921d197394e60735f5906e405373088c1f4413e018d500a6
   languageName: node
   linkType: hard
 
@@ -4006,13 +4009,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:16.9.1":
-  version: 16.9.1
-  resolution: "@types/node@npm:16.9.1"
-  checksum: 10c0/17877153b2fe748e85dd85432c7d6776cfaced7fd69f1998d005812d4865ac02e192a3adde7869ba8f449550f0a80ea6e3369e449a07c587e71222c56478e7d4
-  languageName: node
-  linkType: hard
-
 "@types/npm-package-arg@npm:*":
   version: 6.1.1
   resolution: "@types/npm-package-arg@npm:6.1.1"
@@ -5014,13 +5010,6 @@ __metadata:
   dependencies:
     possible-typed-array-names: "npm:^1.0.0"
   checksum: 10c0/d07226ef4f87daa01bd0fe80f8f310982e345f372926da2e5296aecc25c41cab440916bbaa4c5e1034b453af3392f67df5961124e4b586df1e99793a1374bdb2
-  languageName: node
-  linkType: hard
-
-"await-to-js@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "await-to-js@npm:3.0.0"
-  checksum: 10c0/1e6184cf4090acf24f6573a475901623ec25df494a3e4b9c27eab9cd4a9f1c0bdb8150c41dbb98e719fd2513dbf32ab8cb88d2ac2c2c4c2fa57024e82128a3db
   languageName: node
   linkType: hard
 
@@ -6759,13 +6748,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fflate@npm:^0.8.3":
-  version: 0.8.3
-  resolution: "fflate@npm:0.8.3"
-  checksum: 10c0/eab181ca37f5348ae76d4b6f840e0026e30220e33153289ac942222d8b9638237d486507dbcc09878d724095bd354993a2ee48bbee99c8f2c6440d4448719aa7
-  languageName: node
-  linkType: hard
-
 "figures@npm:3.2.0":
   version: 3.2.0
   resolution: "figures@npm:3.2.0"
@@ -7442,15 +7424,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"image-q@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "image-q@npm:4.0.0"
-  dependencies:
-    "@types/node": "npm:16.9.1"
-  checksum: 10c0/4463f8f4c0b6897c2213dfccf08c7731edcaa0ff8e2dab81ce3cafd5bb97d4eaa7bdd64f715d616910cf7b87aba718e4326ed4270b5d13bccc49af24bf5ce1a1
-  languageName: node
-  linkType: hard
-
 "imgflip.com@workspace:packages/imgflip.com":
   version: 0.0.0-use.local
   resolution: "imgflip.com@workspace:packages/imgflip.com"
@@ -7958,43 +7931,43 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jimp@npm:2.3.0":
-  version: 2.3.0
-  resolution: "jimp@npm:2.3.0"
+"jimp@npm:2.3.1":
+  version: 2.3.1
+  resolution: "jimp@npm:2.3.1"
   dependencies:
-    "@jimp/core": "npm:2.3.0"
-    "@jimp/diff": "npm:2.3.0"
-    "@jimp/js-bmp": "npm:2.3.0"
-    "@jimp/js-gif": "npm:2.3.0"
-    "@jimp/js-ico": "npm:2.3.0"
-    "@jimp/js-jpeg": "npm:2.3.0"
-    "@jimp/js-png": "npm:2.3.0"
-    "@jimp/js-tiff": "npm:2.3.0"
-    "@jimp/plugin-blit": "npm:2.3.0"
-    "@jimp/plugin-blur": "npm:2.3.0"
-    "@jimp/plugin-border": "npm:2.3.0"
-    "@jimp/plugin-circle": "npm:2.3.0"
-    "@jimp/plugin-color": "npm:2.3.0"
-    "@jimp/plugin-contain": "npm:2.3.0"
-    "@jimp/plugin-cover": "npm:2.3.0"
-    "@jimp/plugin-crop": "npm:2.3.0"
-    "@jimp/plugin-displace": "npm:2.3.0"
-    "@jimp/plugin-dither": "npm:2.3.0"
-    "@jimp/plugin-draw": "npm:2.3.0"
-    "@jimp/plugin-fisheye": "npm:2.3.0"
-    "@jimp/plugin-flip": "npm:2.3.0"
-    "@jimp/plugin-hash": "npm:2.3.0"
-    "@jimp/plugin-lut": "npm:2.3.0"
-    "@jimp/plugin-mask": "npm:2.3.0"
-    "@jimp/plugin-morphology": "npm:2.3.0"
-    "@jimp/plugin-print": "npm:2.3.0"
-    "@jimp/plugin-quantize": "npm:2.3.0"
-    "@jimp/plugin-resize": "npm:2.3.0"
-    "@jimp/plugin-rotate": "npm:2.3.0"
-    "@jimp/plugin-threshold": "npm:2.3.0"
-    "@jimp/types": "npm:2.3.0"
-    "@jimp/utils": "npm:2.3.0"
-  checksum: 10c0/a18c6f9b24b8519e6271372edf1485387452e61c77deb1327961ebbf0169af3d3c660fba46e4d058dcd4b4f69f84936e70741254864fbd0f71a6de2ec7a528f3
+    "@jimp/core": "npm:2.3.1"
+    "@jimp/diff": "npm:2.3.1"
+    "@jimp/js-bmp": "npm:2.3.1"
+    "@jimp/js-gif": "npm:2.3.1"
+    "@jimp/js-ico": "npm:2.3.1"
+    "@jimp/js-jpeg": "npm:2.3.1"
+    "@jimp/js-png": "npm:2.3.1"
+    "@jimp/js-tiff": "npm:2.3.1"
+    "@jimp/plugin-blit": "npm:2.3.1"
+    "@jimp/plugin-blur": "npm:2.3.1"
+    "@jimp/plugin-border": "npm:2.3.1"
+    "@jimp/plugin-circle": "npm:2.3.1"
+    "@jimp/plugin-color": "npm:2.3.1"
+    "@jimp/plugin-contain": "npm:2.3.1"
+    "@jimp/plugin-cover": "npm:2.3.1"
+    "@jimp/plugin-crop": "npm:2.3.1"
+    "@jimp/plugin-displace": "npm:2.3.1"
+    "@jimp/plugin-dither": "npm:2.3.1"
+    "@jimp/plugin-draw": "npm:2.3.1"
+    "@jimp/plugin-fisheye": "npm:2.3.1"
+    "@jimp/plugin-flip": "npm:2.3.1"
+    "@jimp/plugin-hash": "npm:2.3.1"
+    "@jimp/plugin-lut": "npm:2.3.1"
+    "@jimp/plugin-mask": "npm:2.3.1"
+    "@jimp/plugin-morphology": "npm:2.3.1"
+    "@jimp/plugin-print": "npm:2.3.1"
+    "@jimp/plugin-quantize": "npm:2.3.1"
+    "@jimp/plugin-resize": "npm:2.3.1"
+    "@jimp/plugin-rotate": "npm:2.3.1"
+    "@jimp/plugin-threshold": "npm:2.3.1"
+    "@jimp/types": "npm:2.3.1"
+    "@jimp/utils": "npm:2.3.1"
+  checksum: 10c0/e33994d70f5c6e7d963a96799224260a23dd696980bcdd4f2176d55938619b2e7c01b232025df429d7ccf35014768c774140dcb98317faa3787fbec60d55dcb2
   languageName: node
   linkType: hard
 
@@ -9852,13 +9825,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"pako@npm:^3.0.3":
-  version: 3.0.3
-  resolution: "pako@npm:3.0.3"
-  checksum: 10c0/556ce60a9232817719a5f80ba77c9facc5741007a27e369305c6c4c3e0f32d700bd394f1d303d29032871b5dde81e3f74574a5834bfafa005f019e964d731dac
-  languageName: node
-  linkType: hard
-
 "parent-module@npm:^1.0.0":
   version: 1.0.1
   resolution: "parent-module@npm:1.0.1"
@@ -9879,16 +9845,6 @@ __metadata:
   version: 1.0.6
   resolution: "parse-bmfont-binary@npm:1.0.6"
   checksum: 10c0/2bcc4f041871ce9cec767105a9438704f114ef43c5827754c4dbcd821f792ec440f8120944d3a5396503e4387e68269ba68d933668a92a3322ad32a079911ea4
-  languageName: node
-  linkType: hard
-
-"parse-bmfont-xml@npm:^1.1.6":
-  version: 1.1.6
-  resolution: "parse-bmfont-xml@npm:1.1.6"
-  dependencies:
-    xml-parse-from-string: "npm:^1.0.0"
-    xml2js: "npm:^0.5.0"
-  checksum: 10c0/e18e816a2553d3d34795e5a60b584f64a327d4a92f83b48dcb01b9ec30fc75b5338488d9f9d25cd8b463665c13f59264464f39e73c0e8d8d3665ce7f4f128328
   languageName: node
   linkType: hard
 
@@ -10039,30 +9995,12 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"pixelmatch@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "pixelmatch@npm:5.3.0"
-  dependencies:
-    pngjs: "npm:^6.0.0"
-  bin:
-    pixelmatch: bin/pixelmatch
-  checksum: 10c0/30850661db29b57cefbe6cf36e930b7517aea4e0ed129e85fcc8ec04a7e6e7648a822a972f8e01d2d3db268ca3c735555caf6b8099a164d8b64d105986d682d2
-  languageName: node
-  linkType: hard
-
 "png2icons@npm:2.0.1":
   version: 2.0.1
   resolution: "png2icons@npm:2.0.1"
   bin:
     png2icons: ./png2icons-cli.js
   checksum: 10c0/76fe204b482b5d6b5b5a19a5157a2def1d12b47abc6ba877d9c193644d320382ee2ddbb7ec80e919c32141a4936d10894dd14e682ec2087099961c11832059e4
-  languageName: node
-  linkType: hard
-
-"pngjs@npm:^6.0.0":
-  version: 6.0.0
-  resolution: "pngjs@npm:6.0.0"
-  checksum: 10c0/ac23ea329b1881d1a10575aff58116dc27b894ec3f5b84ba15c7f527d21e609fbce7ba16d48f8ccb86c7ce45ceed622472765476ab2875949d4bec55e153f87a
   languageName: node
   linkType: hard
 
@@ -10698,13 +10636,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sax@npm:>=0.6.0":
-  version: 1.2.4
-  resolution: "sax@npm:1.2.4"
-  checksum: 10c0/6e9b05ff443ee5e5096ce92d31c0740a20d33002fad714ebcb8fc7a664d9ee159103ebe8f7aef0a1f7c5ecacdd01f177f510dff95611c589399baf76437d3fe3
-  languageName: node
-  linkType: hard
-
 "scrabble-cheater@workspace:packages/scrabble-cheater":
   version: 0.0.0-use.local
   resolution: "scrabble-cheater@workspace:packages/scrabble-cheater"
@@ -10900,13 +10831,6 @@ __metadata:
     "@sigstore/tuf": "npm:^5.0.0"
     "@sigstore/verify": "npm:^4.0.0"
   checksum: 10c0/069fc3923bdb6d6d1f47998d56ca7bd6a0fc08798e5c425df89186cc449d161837557688e6cc690fdba266460e299d2151d32fba5b677d679594cceaefd460b6
-  languageName: node
-  linkType: hard
-
-"simple-xml-to-json@npm:^1.2.7":
-  version: 1.2.7
-  resolution: "simple-xml-to-json@npm:1.2.7"
-  checksum: 10c0/83b7412101634e07a7c02458e3c9d60298e597f0029c642aa0a4a89e3665074663d68acf24e18576be4ae20a6195e0e9d8660c6967660409aa5c9660de48ea49
   languageName: node
   linkType: hard
 
@@ -12295,30 +12219,6 @@ __metadata:
     is-wsl: "npm:^3.1.0"
     powershell-utils: "npm:^0.1.0"
   checksum: 10c0/95f01898b531c240eae84cf7518f9628dd3487f5ebe523f36654347de4d3e35ecc4402acbdf3516632c908c1befca22ae915cfd27ac10f770554ebc89a771133
-  languageName: node
-  linkType: hard
-
-"xml-parse-from-string@npm:^1.0.0":
-  version: 1.0.1
-  resolution: "xml-parse-from-string@npm:1.0.1"
-  checksum: 10c0/485fd096818c360dce4a115444f2157a4ab61b0ec99753b0381ce40a26978dc2eceb8079bcbbbd5cd570901cd7aa7310cad3d5c47084602a5dbf7e530a59edda
-  languageName: node
-  linkType: hard
-
-"xml2js@npm:^0.5.0":
-  version: 0.5.0
-  resolution: "xml2js@npm:0.5.0"
-  dependencies:
-    sax: "npm:>=0.6.0"
-    xmlbuilder: "npm:~11.0.0"
-  checksum: 10c0/c9cd07cd19c5e41c740913bbbf16999a37a204488e11f86eddc2999707d43967197e257014d7ed72c8fc4348c192fa47eb352d1d9d05637cefd0d2e24e9aa4c8
-  languageName: node
-  linkType: hard
-
-"xmlbuilder@npm:~11.0.0":
-  version: 11.0.1
-  resolution: "xmlbuilder@npm:11.0.1"
-  checksum: 10c0/74b979f89a0a129926bc786b913459bdbcefa809afaa551c5ab83f89b1915bdaea14c11c759284bb9b931e3b53004dbc2181e21d3ca9553eeb0b2a7b4e40c35b
   languageName: node
   linkType: hard
 
