@@ -1,3 +1,14 @@
+## 1.17.7 (2026-12-25)
+
+### 🩹 Fixes
+
+- **deps:** bump jimp from 2.3.0 to 2.3.1  [ci skip] ([#1620](https://github.com/ffflorian/node-packages/pull/1620))
+
+### 🏡 Chore
+
+- **deps-dev:** bump typescript from 6.0.3 to 7.1.2 ([#1614](https://github.com/ffflorian/node-packages/pull/1614))
+- **deps-dev:** bump tsx from 4.23.15 to 4.23.16 ([#1617](https://github.com/ffflorian/node-packages/pull/1617))
+
 ## 1.17.6 (2026-12-10)
 
 ### 🩹 Fixes

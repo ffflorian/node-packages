@@ -1,3 +1,18 @@
+## 1.34.6 (2026-12-25)
+
+### 🩹 Fixes
+
+- **deps:** bump table from 6.10.2 to 6.10.4  [ci skip] ([#1621](https://github.com/ffflorian/node-packages/pull/1621))
+
+### 🏡 Chore
+
+- **deps-dev:** bump typescript from 6.0.3 to 7.1.2 ([#1614](https://github.com/ffflorian/node-packages/pull/1614))
+- **deps-dev:** bump tsx from 4.23.15 to 4.23.16 ([#1617](https://github.com/ffflorian/node-packages/pull/1617))
+- **deps-dev:** bump vite from 8.4.2 to 8.4.4 ([#1615](https://github.com/ffflorian/node-packages/pull/1615))
+- **deps-dev:** bump vite from 8.4.1 to 8.4.2 ([#1606](https://github.com/ffflorian/node-packages/pull/1606))
+- **deps-dev:** bump nock from 15.0.6 to 15.0.7 ([#1594](https://github.com/ffflorian/node-packages/pull/1594))
+- **deps-dev:** bump vite from 8.4.0 to 8.4.1 ([#1592](https://github.com/ffflorian/node-packages/pull/1592))
+
 ## 1.34.5 (2026-12-03)
 
 ### 🩹 Fixes
