@@ -1786,7 +1786,7 @@ __metadata:
     commander: "npm:15.1.0"
     cosmiconfig: "npm:10.0.1"
     cross-env: "npm:10.1.0"
-    glob: "npm:15.0.10"
+    glob: "npm:15.0.11"
     jszip: "npm:3.10.2"
     logdown: "npm:3.3.1"
     progress: "npm:2.0.3"
@@ -7089,13 +7089,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:15.0.10":
-  version: 15.0.10
-  resolution: "glob@npm:15.0.10"
+"glob@npm:15.0.11":
+  version: 15.0.11
+  resolution: "glob@npm:15.0.11"
   dependencies:
     minimatch: "npm:^11.0.22"
     path-scurry: "npm:^4.1.5"
-  checksum: 10c0/d5f985acf23a3fa2f321fb1511454322fb11d9ff5b3a8b8db3fc48dfbdc3ec66683613b69dd37fc807b2fca0e9619cf40166e856cb3d1facde76758372a0f2ea
+  checksum: 10c0/f6e61314721d702660c6049749323289fcb2b71921cf55cfd83ac9cf9c302d316d831b4092fe4008c6f0ba2629094435c209f7e24764fdbaabe507f6df8e397f
   languageName: node
   linkType: hard
 
