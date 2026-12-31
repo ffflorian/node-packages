@@ -1,3 +1,9 @@
+## 3.18.13 (2026-12-31)
+
+### 🩹 Fixes
+
+- **deps:** bump glob from 15.0.15 to 15.0.16 ([#1636](https://github.com/ffflorian/node-packages/pull/1636))
+
 ## 3.18.12 (2026-12-31)
 
 ### 🩹 Fixes
