@@ -4,16 +4,16 @@
   "devDependencies": {
     "@ffflorian/oxfmt-config": "workspace:*",
     "@ffflorian/oxlint-config": "workspace:*",
-    "@nx/js": "24.1.1",
+    "@nx/js": "24.2.1",
     "@types/node": "~26",
     "eslint": "10.17.0",
     "eslint-plugin-perfectionist": "5.14.0",
     "lefthook": "2.3.3",
-    "nx": "24.1.1",
+    "nx": "24.2.1",
     "oxfmt": "0.84.0",
     "oxlint": "1.99.0",
     "typescript": "7.1.2",
-    "vite": "8.4.4",
+    "vite": "8.4.6",
     "vitest": "5.1.2"
   },
   "engines": {
