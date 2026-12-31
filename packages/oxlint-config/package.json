@@ -2,7 +2,7 @@
   "author": "Florian Imdahl <git@ffflorian.de>",
   "description": "@ffflorian's oxlint configuration",
   "devDependencies": {
-    "oxlint": "1.98.0"
+    "oxlint": "1.99.0"
   },
   "files": [
     "index.json",
