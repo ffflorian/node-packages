@@ -1,3 +1,11 @@
+## 1.4.7 (2026-12-31)
+
+### 🩹 Fixes
+
+- **deps:** bump globals from 17.15.0 to 17.15.1  [ci skip] ([#1634](https://github.com/ffflorian/node-packages/pull/1634))
+- **deps:** bump typescript-eslint from 8.76.0 to 8.77.0  [ci skip] ([#1633](https://github.com/ffflorian/node-packages/pull/1633))
+- **deps:** bump eslint-plugin-oxlint from 1.98.0 to 1.99.0  [ci skip] ([#1632](https://github.com/ffflorian/node-packages/pull/1632))
+
 ## 1.4.6 (2026-12-25)
 
 ### 🩹 Fixes

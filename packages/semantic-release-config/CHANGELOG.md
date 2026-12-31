@@ -1,3 +1,17 @@
+## 1.2.2 (2026-12-31)
+
+### 🩹 Fixes
+
+- **deps:** bump conventional-changelog-conventionalcommits  [ci skip] ([#1631](https://github.com/ffflorian/node-packages/pull/1631))
+
+### 🏡 Chore
+
+- **deps-dev:** bump the oxc group with 2 updates  [ci skip] ([#1628](https://github.com/ffflorian/node-packages/pull/1628))
+- **deps-dev:** bump the oxc group with 2 updates ([#1613](https://github.com/ffflorian/node-packages/pull/1613))
+- **deps-dev:** bump the oxc group with 2 updates ([#1602](https://github.com/ffflorian/node-packages/pull/1602))
+- **deps-dev:** bump the oxc group with 2 updates ([#1588](https://github.com/ffflorian/node-packages/pull/1588))
+- **deps-dev:** bump the oxc group with 2 updates  [ci skip] ([#1574](https://github.com/ffflorian/node-packages/pull/1574))
+
 ## 1.2.1 (2026-11-26)
 
 ### 💅 Refactors

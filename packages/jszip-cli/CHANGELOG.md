@@ -1,3 +1,13 @@
+## 3.18.12 (2026-12-31)
+
+### 🩹 Fixes
+
+- **deps:** bump glob from 15.0.11 to 15.0.15 ([#1635](https://github.com/ffflorian/node-packages/pull/1635))
+
+### 🏡 Chore
+
+- **deps-dev:** bump vite from 8.4.4 to 8.4.6  [ci skip] ([#1630](https://github.com/ffflorian/node-packages/pull/1630))
+
 ## 3.18.11 (2026-12-30)
 
 ### 🩹 Fixes
