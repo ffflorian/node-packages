@@ -1314,10 +1314,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@conventional-changelog/template@npm:^1.4.0":
-  version: 1.4.1
-  resolution: "@conventional-changelog/template@npm:1.4.1"
-  checksum: 10c0/bb788a211075c0ab1d0e7b56ab0e90719a831947d26d8009728453917e54080533c6e4b97f79275e6980e54e22503accefa0fc1993d246361ef3f2afdee4b4fd
+"@conventional-changelog/template@npm:^1.4.2":
+  version: 1.4.2
+  resolution: "@conventional-changelog/template@npm:1.4.2"
+  checksum: 10c0/4411d80ee84bc64d6327fa67c9747c1b1dc6151bbb2af3eca632e5b0e1710b30b8782ac62842a61b37dba049b1986b165b3304c9370278c7332769845d8f29d4
   languageName: node
   linkType: hard
 
@@ -1861,7 +1861,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@ffflorian/semantic-release-config@workspace:packages/semantic-release-config"
   dependencies:
-    conventional-changelog-conventionalcommits: "npm:10.4.1"
+    conventional-changelog-conventionalcommits: "npm:10.4.3"
     oxfmt: "npm:0.83.0"
   peerDependencies:
     "@semantic-release/changelog": ">= 3.0.0"
@@ -5613,12 +5613,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"conventional-changelog-conventionalcommits@npm:10.4.1":
-  version: 10.4.1
-  resolution: "conventional-changelog-conventionalcommits@npm:10.4.1"
+"conventional-changelog-conventionalcommits@npm:10.4.3":
+  version: 10.4.3
+  resolution: "conventional-changelog-conventionalcommits@npm:10.4.3"
   dependencies:
-    "@conventional-changelog/template": "npm:^1.4.0"
-  checksum: 10c0/a03c982c12255025cab0e3197b36e4a7e8cc411f20e8edc22cf86126db870093003472db1019103c6680804750638c96fa96da1c6738e506b790445de3c7b032
+    "@conventional-changelog/template": "npm:^1.4.2"
+  checksum: 10c0/08ca2acee2b4e428cbc2d4784d32852ec60b72c8c74fbd87e1aabf567f781d036658531966e4de86c74622792e24443cad7bd5b8fbe903b5dca9a5179a458a61
   languageName: node
   linkType: hard
 
